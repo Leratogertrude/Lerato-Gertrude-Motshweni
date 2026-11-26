@@ -161,6 +161,14 @@ This section presents the team's shared purpose, values, responsibilities and wo
 ### Evidence
 [[Evidence.pdf][(https://github.com/Leratogertrude/Lerato-Gertrude-Motshweni/blob/dcf44f9cce00c47f2419b905b371f004ea33a2e4/Agile%20Team%20Charter/Evidence.pdf)]
 
+<img width="667" height="827" alt="image" src="https://github.com/user-attachments/assets/8894ffe8-9af8-48bf-aa97-da3f43d51680" />
+<img width="668" height="836" alt="image" src="https://github.com/user-attachments/assets/469d0569-4b12-4a45-b091-06df4e329ac7" />
+<img width="676" height="822" alt="image" src="https://github.com/user-attachments/assets/c5a49eee-a994-4b83-9fb1-6a37ce333319" />
+<img width="678" height="840" alt="image" src="https://github.com/user-attachments/assets/92060314-3c96-4d54-be8e-ffceeeeb7154" />
+
+
+
+
 ---
 ### Reflection
 
