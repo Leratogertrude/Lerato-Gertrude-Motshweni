@@ -75,7 +75,7 @@ https://drive.google.com/file/d/1swtq1fyxoFqVqoV0dVRjnhiBsVVgwDz8/view?usp=drive
 ## Reflection: Mock Interview Video (STAR Method)
 
 ### Situation
-As part of the Work Readiness training in Project Presentation 3 (PRP370S), I had to
+As part of the Work Readiness training in Project Presentation 3 , I had to
 record a mock interview video, due on 9 March 2026. The questions came from pages 11
 and 12 of the subject guide and were grouped into behavioural, situational, technical
 and general categories. I am a third-year ICT student specialising in Communication
@@ -98,15 +98,15 @@ of dress, setting, eye contact and clarity of speech. The questions I chose were
 I prepared by thinking about real experiences I could draw on rather than giving
 generic answers. For the behavioural question I used a genuine example from November
 last year, when I had a major network design project due during my final examinations.
-I structured that answer using STAR: the situation (exams and a configuration-heavy
-project at the same time), the task (deliver a technically sound network layout without
-falling behind in other modules), the action (treating my day like a work shift —
-mornings for the project when my mind was freshest, afternoons for revision), and the
-result (a fully functional project submitted on time while still feeling prepared for
-exams).
+I structured that answer using STAR: the situation ,exams and a configuration heavy
+project at the same time, the task ,deliver a technically sound network layout without
+falling behind in other modules, the action ,treating my day like a work shift 
+mornings for the project when my mind was freshest, afternoons for revision, and the
+result ,a fully functional project submitted on time while still feeling prepared for
+exams.
 
 I recorded the video on my phone in my room at res, dressed semi-formally, and made
-sure the space was quiet and reasonably lit. I did not get it right first time — I
+sure the space was quiet and reasonably lit. I did not get it right first time .I
 recorded several takes because I made mistakes, stumbled over words or lost my train of
 thought. Each take helped me tighten my answers. Once I was satisfied, I watched the
 final version back and submitted the .mov file on Blackboard on 9 March, before the
@@ -116,7 +116,7 @@ final version back and submitted the .mov file on Blackboard on 9 March, before 
 The final video was 3 minutes 34 seconds long and answered all four questions. Watching
 it back was the most valuable part of the exercise. I noticed three things I need to
 work on: my eye contact drifted away from the camera when I was thinking, I used filler
-words and occasionally repeated myself, and my pace was uneven — I spoke quickly in
+words and occasionally repeated myself, and my pace was uneven ,I spoke quickly in
 places where I should have slowed down. I also realised the video was shorter than the
 recommended 5–10 minutes, which told me my answers could have included more detail and
 specific examples, especially for the stress and teamwork questions.
@@ -124,7 +124,7 @@ specific examples, especially for the stress and teamwork questions.
 On the positive side, my answers had a clear structure, I linked my responses back to
 ICT and networking, and the STAR-based answer about prioritising my project and exams
 was the strongest part of the interview. The key lessons I am taking into real
-interviews are: look at the camera (or the interviewer) rather than at my notes, pause
+interviews are: look at the camera or the interviewer rather than at my notes, pause
 briefly instead of filling silence, slow my pace, and expand answers with concrete
 examples. Recording myself showed me habits I would never have noticed otherwise, and
 it has made me more confident about speaking in online interviews and virtual meetings,
